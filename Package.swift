@@ -14,8 +14,8 @@ let package = Package(
    targets: [
       .binaryTarget(
          name: "DoordeckSDK",
-         url: "https://cdn.doordeck.com/xcframework/v2.14.0/DoordeckSDK.xcframework.zip",
-         checksum: "ac04fbe5f806d670a8705c86036883c94f62285f68fdc93d73a1c82703e7a107"
+         url: "https://cdn.doordeck.com/xcframework/v2.16.0/DoordeckSDK.xcframework.zip",
+         checksum: "7ffaaacaabca0c3a8224ceca9dc42063c08f464868a04b31af2549a884b3bc78"
       )
    ]
 )
